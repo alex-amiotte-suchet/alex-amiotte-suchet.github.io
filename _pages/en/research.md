@@ -87,7 +87,7 @@ This article analyses the emergence and subsequent decline of Article 8, a publi
 ## Other contributions
 Kahan, G., Jourdan, A., Amiotte Suchet, A., Leonard, C., Bensussan, H., Monnet, E., & Pompougnac, H. (2026), ["Planification Écologique: Reality and Aspiration"](https://sciencespo.hal.science/hal-05740437/), Débats du LIEPP, 15p. 
 <details markdown="1">
-<summary>Résumé</summary>
+<summary>Abstract</summary>
 Ecological planning in France remains ill-defined. Conceptually, it often serves as a canvas upon which we project different meanings — at times evoking a nostalgia for an earlier period, in other moments a vague placeholder for progressive politics. As Mathilde Viennot has written, “La planification écologique reste donc à inventer. It hints at a new political project, but without clear definition or parameters. With the support of LIEPP as well as the International Network for Democratic Economic Planning, I convened a workshop on March 19th, 2026 to illuminate this still-fuzzy concept. The proceedings were both descriptive and normative, with the aim of foregrounding concrete institutional contexts where we might locate and evaluate ecological planning. The following debate compiles the interventions made by these participants in an abridged form. They mirror the two core themes of the event. First, we turn to scholars of France’s previous planning experience. Namely, postwar France and its dirigiste approach to industrial development has been the subject of a broad and wide-ranging literature. In the context of today’s debates on ecological transitions, it is increasingly held up as a model by social scientists. 
 </details>
 
