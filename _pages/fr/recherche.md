@@ -81,6 +81,15 @@ Contemporary economic policies have become increasingly reliant on lending and g
 Cet article analyse l’émergence, puis le déclin, d’un dispositif de garantie publique pour le financement des PME : l’article 8. Inventé en 1936, inséré après-guerre au sein des crédits d’équipement mobilisables, il connaît un développement rapide dans les années 1970, et concernera jusqu’à 2 % des crédits aux entreprises au début des années 1980. Reposant sur la participation de groupements corporatistes, ce dispositif était financièrement avantageux pour les pouvoirs publics. Cependant, nous montrons que son déclin, puis son remplacement par le dispositif actuel des fonds publics de garantie, dans le courant des années 1980-1990, peuvent s’expliquer par celui de ces structures corporatistes héritées de l’entre-deux-guerres et du système de régulation du crédit né dans l’après-guerre après 1945.
 </details>
 
+## Autres publications
+Kahan, G., Jourdan, A., Amiotte Suchet, A., Leonard, C., Bensussan, H., Monnet, E., & Pompougnac, H. (2026), ["Planification Écologique: Reality and Aspiration"](https://sciencespo.hal.science/hal-05740437/), Débats du LIEPP, 15p. 
+
+
+<details markdown="1">
+<summary>Résumé</summary>
+Ecological planning in France remains ill-defined. Conceptually, it often serves as a canvas upon which we project different meanings — at times evoking a nostalgia for an earlier period, in other moments a vague placeholder for progressive politics. As Mathilde Viennot has written, “La planification écologique reste donc à inventer. It hints at a new political project, but without clear definition or parameters. With the support of LIEPP as well as the International Network for Democratic Economic Planning, I convened a workshop on March 19th, 2026 to illuminate this still-fuzzy concept. The proceedings were both descriptive and normative, with the aim of foregrounding concrete institutional contexts where we might locate and evaluate ecological planning. The following debate compiles the interventions made by these participants in an abridged form. They mirror the two core themes of the event. First, we turn to scholars of France’s previous planning experience. Namely, postwar France and its dirigiste approach to industrial development has been the subject of a broad and wide-ranging literature. In the context of today’s debates on ecological transitions, it is increasingly held up as a model by social scientists. 
+</details>
+
 ## Regards croisés sur l'économie
 
 *Regards croisés sur l'économie* est une revue de sciences sociales à comité de rédaction visant à construire des points entre la recherche et le débat public.
