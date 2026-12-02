@@ -19,7 +19,7 @@ Vous trouverez sur cette page un résumé de mes travaux en cours, individuels e
 ## Documents de travail
 
 ### The power of public funding. Various funding instruments and their certification effects
-*En révision.*
+*R&R at* Research Policy
 
 [Document de travail](http://dx.doi.org/10.2139/ssrn.7005927)
 
