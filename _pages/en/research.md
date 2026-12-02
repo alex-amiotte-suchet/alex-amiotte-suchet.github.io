@@ -20,7 +20,7 @@ On this page you will find a summary of my work in progress, both individual and
 ## Work in progress
 
 ### The power of public funding. Various funding instruments and their certification effects
-*Under review.*
+*R&R at* Research Policy
 
 [SSRN working paper](http://dx.doi.org/10.2139/ssrn.7005927)
 
